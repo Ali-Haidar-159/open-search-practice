@@ -1,0 +1,6 @@
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Imran","city":"Dhaka"}, "status_code":"PENDING", "status_message":"Processing", "price":135, "order_date":"2026-03-14", "notes":"Express delivery" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Lina","city":"Chittagong"}, "status_code":"SHIPPED", "status_message":"Completed", "price":90, "order_date":"2026-03-14", "notes":"Gift wrap" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Tariq","city":"Sylhet"}, "status_code":"DELIVERED", "status_message":"Completed", "price":70, "order_date":"2026-03-14", "notes":"Normal delivery" }

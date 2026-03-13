@@ -1,0 +1,39 @@
+POST /orders/_bulk
+{ "index": {} }
+{ "category": "electronic", "customer": {"name": "Ali","city": "Dhaka"}, "status_code": "PENDING", "status_message": "Processing", "price": 120, "order_date": "2026-03-12", "notes": "Urgent delivery" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Sara","city": "Chittagong"}, "status_code": "SHIPPED", "status_message": "Completed", "price": 80, "order_date": "2026-03-11", "notes": "Gift wrap" }
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Rahim","city": "Dhaka"}, "status_code": "DELIVERED", "status_message": "Completed", "price": 150, "order_date": "2026-03-10", "notes": "Handle with care" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Fatema","city": "Sylhet"}, "status_code": "PENDING", "status_message": "Processing", "price": 60, "order_date": "2026-03-09", "notes": "Urgent" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Karim","city": "Khulna"}, "status_code": "CANCELLED", "status_message": "Cancelled", "price": 200, "order_date": "2026-03-08", "notes": "Return" }
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Nadia","city": "Rajshahi"}, "status_code": "SHIPPED", "status_message": "Completed", "price": 90, "order_date": "2026-03-07", "notes": "Gift" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Rafi","city": "Dhaka"}, "status_code": "PENDING", "status_message": "Processing", "price": 50, "order_date": "2026-03-06", "notes": "Normal delivery" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Sadia","city": "Barishal"}, "status_code": "SHIPPED", "status_message": "Completed", "price": 75, "order_date": "2026-03-05", "notes": "Gift wrap" }
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Tanvir","city": "Dhaka"}, "status_code": "DELIVERED", "status_message": "Completed", "price": 130, "order_date": "2026-03-04", "notes": "Fragile" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Rina","city": "Chittagong"}, "status_code": "PENDING", "status_message": "Processing", "price": 55, "order_date": "2026-03-03", "notes": "Normal" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Shakib","city": "Dhaka"}, "status_code": "SHIPPED", "status_message": "Completed", "price": 95, "order_date": "2026-03-02", "notes": "Gift wrap" }
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Rumana","city": "Sylhet"}, "status_code": "DELIVERED", "status_message": "Completed", "price": 140, "order_date": "2026-03-01", "notes": "Urgent" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Jasim","city": "Khulna"}, "status_code": "CANCELLED", "status_message": "Cancelled", "price": 180, "order_date": "2026-02-28", "notes": "Return" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Ayesha","city": "Rajshahi"}, "status_code": "PENDING", "status_message": "Processing", "price": 70, "order_date": "2026-02-27", "notes": "Normal" }
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Monir","city": "Dhaka"}, "status_code": "SHIPPED", "status_message": "Completed", "price": 110, "order_date": "2026-02-26", "notes": "Fragile" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Sabina","city": "Barishal"}, "status_code": "PENDING", "status_message": "Processing", "price": 65, "order_date": "2026-02-25", "notes": "Normal delivery" }
+{ "index": {} }
+{ "category": "fashion", "customer": {"name": "Rafiq","city": "Chittagong"}, "status_code": "DELIVERED", "status_message": "Completed", "price": 85, "order_date": "2026-02-24", "notes": "Gift wrap" }
+{ "index": {} }
+{ "category": "electronics", "customer": {"name": "Farhan","city": "Dhaka"}, "status_code": "PENDING", "status_message": "Processing", "price": 125, "order_date": "2026-02-23", "notes": "Urgent" }
+{ "index": {} }
+{ "category": "home", "customer": {"name": "Tahmina","city": "Sylhet"}, "status_code": "SHIPPED", "status_message": "Completed", "price": 60, "order_date": "2026-02-22", "notes": "Normal" }

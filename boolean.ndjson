@@ -1,0 +1,29 @@
+{
+  "query": {
+    "bool": {
+      "must": [
+        {
+          "match": {
+            "department": "CSE"
+          }
+        }
+      ],
+      "must_not": [
+        {
+          "range": {
+                "enrollment_year": {
+                  "gte": 2021
+                }
+              }
+            }
+      ] ,
+      "should": [
+        {
+          "match": {
+            "name": "Jamal"
+          }
+        }
+      ]
+    }
+  }
+}

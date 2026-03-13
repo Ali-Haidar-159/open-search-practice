@@ -1,0 +1,41 @@
+PUT /orders
+{
+  "mappings": {
+    "dynamic": true ,
+    "dynamic_templates" : [
+      {
+        "status_field" :{
+          "match_mapping_type" : "string" ,
+          "path_match" : "status*" ,
+          "mapping" : {
+            "type" : "keyword"
+          }
+        }
+      },
+      {
+        "price_field" :{
+          "match_mapping_type" : "double" ,
+          "path_match" : "price*" ,
+          "mapping" : {
+            "type" : "scaled_float"
+          }
+        }
+      }
+      
+    ] ,
+    "properties": {
+      "category" :{
+        "type": "text" ,
+        "analyzer": "standard"
+      } ,
+      "customer" : {
+        "type": "object" ,
+        "properties": {
+          "name" : {"type" : "text"} ,
+          "city" : {"type" : "text"}
+        }
+      }
+    }
+    
+  }
+}
