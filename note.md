@@ -1,4 +1,4 @@
-#  1.Create a table/index :
+###  1.Create a table/index :
 ```sql
 CREATE TABLE products(
   id INT PRIMARY KEY,
@@ -23,7 +23,7 @@ PUT products
 ```
 
 
-# 2.Insert data into a table/index :
+### 2.Insert data into a table/index :
 ```sql
 INSERT INTO products VALUES (1,'iPhone 15',1200,'mobile');
 INSERT INTO products VALUES (2,'Samsung Galaxy',900,'mobile');
@@ -57,7 +57,7 @@ POST products/_doc
 ```
 
 
-# 3.Print all data from a table/index :
+### 3.Print all data from a table/index :
 ```sql
 SELECT * FROM products;
 ```
@@ -71,7 +71,7 @@ GET products/_search
 }
 ```
 
-# 4.Print a specifiq from a table/index :
+### 4.Print a specifiq from a table/index :
 ```sql
 SELECT name, price FROM products;
 ```
@@ -87,7 +87,7 @@ GET products/_search
 ```
 
 
-# 5.Filter data from a table/index using a condtion :
+### 5.Filter data from a table/index using a condtion :
 ```sql
 SELECT * FROM products WHERE id=1 ;
 
@@ -118,7 +118,7 @@ GET products/_search
 ```
 
 
-## 6.If we want to add multiple condition then we have to use bool query :
+### 6.If we want to add multiple condition then we have to use bool query :
 ```sql
 SELECT * FROM products 
 WHERE price > 100 AND category = 'Fashion';
@@ -159,7 +159,7 @@ should --> is a Array of condtions (OR operation)
 | `term`      | Exact match              | No      | `WHERE column = value`              |
 | `terms`     | Multiple exact values    | No      | `WHERE column IN (val1, val2)`     |
 
-# 7.Print a data in a order (asc or desc) :
+### 7.Print a data in a order (asc or desc) :
 ```sql
 SELECT * FROM products
 ORDER BY price ASC; 
@@ -177,7 +177,7 @@ GET products/_search
 }
 ```
 
-# 8.Check the Null value from a table/index :
+### 8.Check the Null value from a table/index :
 ```sql
 SELECT * FROM products WHERE category IS NULL;
 SELECT * FROM products WHERE category IS NOT NULL;
@@ -241,7 +241,7 @@ GET products/_search
 ```
 
 
-# 9.Print a specifiq data (skip first 3 and print next 5)from a table/index :
+### 9.Print a specifiq data (skip first 3 and print next 5)from a table/index :
 ```sql
 SELECT * FROM products
 ORDER BY price ASC
@@ -264,7 +264,7 @@ GET products/_search
 ```
 
 
-# 10.Multiple exact values filter :
+### 10.Multiple exact values filter :
 ```sql
 SELECT * FROM products
 WHERE id IN (1,5,8,9);
@@ -292,7 +292,7 @@ GET products/_search
 ```
 
 
-# 11.Alias the index name :
+### 11.Alias the index name :
 ```sql
 SELECT *
 FROM products AS p
@@ -313,7 +313,7 @@ POST _aliases
 }
 ```
 
-# 12.Dlete a single data :
+### 12.Dlete a single data :
 ```sql
 DELETE FROM products
 WHERE id = 1;
@@ -323,7 +323,7 @@ WHERE id = 1;
 DELETE products/_doc/101
 ```
 
-# 13.Delete multiple data :
+### 13.Delete multiple data :
 ```sql
 DELETE FROM products
 WHERE category = 'electronics';
@@ -341,7 +341,7 @@ POST products/_delete_by_query
 ```
 
 
-# 15.Update Data :
+### 14.Update Data :
 ```sql
 UPDATE products
 SET price = 1000
@@ -357,7 +357,7 @@ POST products/_update/101
 }
 ```
 
-# 15.Delete index:
+### 15.Delete index:
 ```sql
 DROP TABLE products;
 ```
@@ -367,7 +367,7 @@ DELETE customers
 ```
 
 
-# 16.Multi Field mapping :
+### 16.Multi Field mapping :
 
 ```json
 "country": {
