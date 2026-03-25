@@ -1,1 +1,6 @@
 curl -H "Content-Type: application/x-ndjson" -X GET "https://localhost:9200/students/_search" -ku admin:Ali@1234! --data-binary "@boolean.ndjson"
+
+
+
+
+curl -H "Content-Type: application/x-ndjson" -X <REQUEST> "https://localhost:9200/<index_name>/<_api>" -ku <user_name>:<password> --data-binary "@<file_name>"
